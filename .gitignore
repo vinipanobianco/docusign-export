@@ -1,0 +1,29 @@
+# Credenciais e segredos
+.env
+private.key
+*.pem
+
+# Downloads gerados
+downloads/*
+!downloads/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# IDE e SO
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
